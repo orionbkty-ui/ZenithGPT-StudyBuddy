@@ -1,0 +1,6 @@
+{
+  "name": "Zenith GPT",
+  "description": "An inclusive, multilingual AI-powered educational assistant to simplify complex academic concepts, translate material into Indian languages, provide text-to-speech support, and generate interactive quizzes and revision notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
